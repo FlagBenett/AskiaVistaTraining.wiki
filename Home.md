@@ -10,7 +10,13 @@
 * JSON
 * Javascript
 
-## Part 1 : Authentification
+## Part 1 : Setup
+1. Files vs localhost
+1. Authorize on Server
+1. Edit Connect.js
+
+
+## Part 2 : Authentification
 Par token : 1.html
 Par JQuery : 2.html
 Par parameter avec authenticityTokenUrlParam : 3.html
